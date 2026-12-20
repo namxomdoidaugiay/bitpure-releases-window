@@ -1,0 +1,79 @@
+<p align="center">
+  <img src="assets/app-icon-1x1.png" alt="BitPure Logo" width="96" />
+</p>
+
+<h1 align="center">BitPure Audiophile Player</h1>
+
+<p align="center">
+  <strong>An Audiophile desktop music player for Windows</strong> — built on <strong>foobar2000 v2 (x64)</strong> and the <strong>Gatefold WebView2</strong> interface.<br />
+  Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
+</p>
+
+<p align="center">
+  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+    <img src="https://img.shields.io/badge/release-v1.0.0-e07a2f?style=flat-square" alt="Release v1.0.0" />
+  </a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 | 11" />
+  <img src="https://img.shields.io/badge/languages-EN%20%7C%20VI%20%7C%20RU%20%7C%20DE%20%7C%20ES%20%7C%20ZH-4c8bf5?style=flat-square" alt="6 Languages" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-Proprietary_%2B_MIT-555555?style=flat-square" alt="License" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.0.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a>
+</p>
+
+---
+
+## Download
+
+Get the latest official release from the [**Releases**](https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest) page:
+
+| File | Type | Description |
+| :--- | :--- | :--- |
+| **`BitPure-Setup-1.0.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
+| **`BitPure-Portable-1.0.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
+
+---
+
+## Key Features
+
+- **foobar2000 Playback Engine (multi-format & bit-perfect):**
+  - Plays virtually all audio formats: Hi-Res & Lossless (**FLAC, WAV, ALAC, AIFF, APE, WavPack**), **DSD / SACD** (**DSF, DFF, ISO**), **CUE sheets**, and lossy formats (**MP3, AAC, OGG, Opus, WMA**).
+  - High-precision output support (WASAPI Shared/Exclusive, ASIO) with fast library and playlist management.
+- **Bit Stream Hi-Res (UPnP/DLNA):**
+  - Stream Hi-Res/Lossless audio directly to DLNA-compatible amplifiers and streamers (e.g., Onkyo).
+  - Fast multi-drive local folder browsing ($O(1)$ RAM hierarchy index).
+  - Built-in artwork proxy to prevent CORS issues.
+- **Google Drive Streaming:**
+  - Browse folders and stream music directly from a mounted Google Drive virtual disk.
+  - Unified Format / Duration columns across Library, Google Drive, and Bit Stream.
+- **Audio Analysis & Track Inspector:**
+  - Real-time True Peak, Clipping, Dynamic Range (DR), LUFS, and Stereo Phase inspection.
+  - Spectrogram view with a throttled, GPU-friendly playhead loop.
+- **Internet Radio Hub:**
+  - Curated & searchable filters ranked by popularity with two-way Playlist sync.
+  - Built-in **Link Health Check** and **Hide Dead Stations** shared between the Radio tab and Playlist view.
+- **Lightweight Fluent Glass UI (~0% GPU):**
+  - Adaptive color palette extracted from album art.
+  - Downscaled blurred backdrop and static 3-bar equalizer for minimal GPU usage during playback.
+- **6 Languages:**
+  - Full UI support for **English**, **Vietnamese**, **Russian**, **German**, **Spanish**, and **Chinese** (`Auto` detection falls back to `EN`).
+
+---
+
+## License & Notice
+
+This repository hosts **official binary releases only**.
+
+- The original **Gatefold** base UI is licensed under the **MIT License** (see [`LICENSE`](LICENSE) and [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
+- All original **BitPure** extensions (Bit Stream Hi-Res/DLNA bridge, Google Drive streaming bridge, Internet Radio Hub, custom UI enhancements, 6-language localization, launcher, and Windows installer) are **© 2026 @namxomdoidaugiay — All Rights Reserved**. Source code is maintained privately and may not be copied, modified, or redistributed without prior written permission.
+
+BitPure is provided free of charge for personal use and is not affiliated with foobar2000, Microsoft, or Google.
