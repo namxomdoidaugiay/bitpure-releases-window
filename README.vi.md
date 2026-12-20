@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v1.0.0-e07a2f?style=flat-square" alt="Release v1.0.0" />
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 | 11" />
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.0.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
@@ -30,11 +30,27 @@
   <a href="README.md">Read in English</a> · <strong>Tiếng Việt</strong>
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/01-now-playing.jpg" alt="BitPure Now Playing & Phân tích âm thanh" width="100%" />
+</p>
+
+---
+
+## Hình ảnh giao diện
+
+| Danh sách phát & Phân tích âm thanh | Thư viện Album |
+| :---: | :---: |
+| ![Danh sách phát](assets/screenshots/02-playlist.jpg) | ![Thư viện Album](assets/screenshots/03-library-albums.jpg) |
+| **Phát nhạc từ Google Drive** | **Bit Stream Hi-Res (UPnP/DLNA)** |
+| ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
+| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (DSD128 & Spectrogram)** |
+| ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
+
 ---
 
 ## Tải về
 
-Tải bản phát hành chính thức mới nhất tại trang [**Releases**](https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest):
+Tải bản phát hành chính thức mới nhất tại trang [**Releases**](https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest):
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |

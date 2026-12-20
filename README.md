@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v1.0.0-e07a2f?style=flat-square" alt="Release v1.0.0" />
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 | 11" />
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest">
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.0.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
@@ -30,11 +30,27 @@
   <strong>English</strong> · <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
+<p align="center">
+  <img src="assets/screenshots/01-now-playing.jpg" alt="BitPure Now Playing & Audio Analysis" width="100%" />
+</p>
+
+---
+
+## Screenshots
+
+| Playlist & Audio Analysis | Library Albums |
+| :---: | :---: |
+| ![Playlist & Audio Analysis](assets/screenshots/02-playlist.jpg) | ![Library Albums](assets/screenshots/03-library-albums.jpg) |
+| **Google Drive Streaming** | **Bit Stream Hi-Res (UPnP/DLNA)** |
+| ![Google Drive Streaming](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
+| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (DSD128 & Spectrogram)** |
+| ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
+
 ---
 
 ## Download
 
-Get the latest official release from the [**Releases**](https://github.com/namxomdoidaugiay/Official-binary-releases-for-BitPure-Audiophile-Player-Windows-/releases/latest) page:
+Get the latest official release from the [**Releases**](https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest) page:
 
 | File | Type | Description |
 | :--- | :--- | :--- |
