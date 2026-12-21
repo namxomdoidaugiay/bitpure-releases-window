@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.0.5-e07a2f?style=flat-square" alt="Release v1.0.5" />
+    <img src="https://img.shields.io/badge/release-v1.0.6-e07a2f?style=flat-square" alt="Release v1.0.6" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.0.5-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.0.6-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -57,8 +57,8 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.0.5.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
-| **`BitPure-Portable-1.0.5.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
+| **`BitPure-Setup-1.0.6.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
+| **`BitPure-Portable-1.0.6.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
 ---
 
