@@ -13,6 +13,9 @@
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v1.0.5-e07a2f?style=flat-square" alt="Release v1.0.5" />
   </a>
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
+    <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
+  </a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 | 11" />
   <img src="https://img.shields.io/badge/languages-EN%20%7C%20VI%20%7C%20RU%20%7C%20DE%20%7C%20ES%20%7C%20ZH-4c8bf5?style=flat-square" alt="6 Languages" />
   <a href="LICENSE">
