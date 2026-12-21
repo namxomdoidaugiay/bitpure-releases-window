@@ -85,6 +85,29 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 
 ---
 
+## Feedback & Support
+
+BitPure is **100% free** and **ad-free**. Suggestions, bug reports, and feature ideas are always welcome:
+
+- **GitHub Issues:** [Report a bug or suggest a feature](https://github.com/namxomdoidaugiay/bitpure-releases-window/issues)
+- **Email:** `namxomdoidaugiay@gmail.com`
+- **Zalo (Vietnam):** `0916290490` ([Chat on Zalo](https://zalo.me/0916290490))
+
+### Buy the author a coffee (optional)
+
+If BitPure brings you a better listening experience and you'd like to support ongoing development:
+
+<p align="center">
+  <img src="assets/qr-donate.jpg" alt="TPBank VietQR Donate" width="220" />
+</p>
+
+<p align="center">
+  <sub><strong>Vietnam:</strong> Scan with any banking app (TPBank · VietQR / Napas 247).<br />
+  <strong>International supporters:</strong> PayPal / Ko-fi link coming soon — feel free to reach out via <code>namxomdoidaugiay@gmail.com</code>.</sub>
+</p>
+
+---
+
 ## License & Notice
 
 This repository hosts **official binary releases only**.

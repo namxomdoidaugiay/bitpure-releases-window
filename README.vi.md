@@ -70,6 +70,29 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 ---
 
+## Góp ý & Mời cà phê
+
+BitPure hoàn toàn **MIỄN PHÍ** và **không quảng cáo**. Mọi góp ý, báo lỗi hoặc đề xuất tính năng đều rất được hoan nghênh:
+
+- **GitHub Issues:** [Gửi góp ý / báo lỗi công khai](https://github.com/namxomdoidaugiay/bitpure-releases-window/issues)
+- **Email:** `namxomdoidaugiay@gmail.com`
+- **Zalo:** `0916290490` ([Nhắn tin Zalo](https://zalo.me/0916290490))
+
+### Mời tác giả ly cà phê (tùy tâm)
+
+Nếu bạn yêu thích BitPure và muốn tiếp sức cho tác giả duy trì, cập nhật thêm tính năng mới:
+
+<p align="center">
+  <img src="assets/qr-donate.jpg" alt="Mã QR TPBank ủng hộ" width="220" />
+</p>
+
+<p align="center">
+  <sub><strong>Việt Nam:</strong> Quét mã TPBank (VietQR / Napas 247) bằng app Ngân hàng bất kỳ.<br />
+  <strong>Quốc tế:</strong> Sẽ bổ sung link PayPal / Ko-fi sớm — có thể liên hệ qua <code>namxomdoidaugiay@gmail.com</code>.</sub>
+</p>
+
+---
+
 ## Bản quyền & Lưu ý
 
 Kho lưu trữ này chỉ cung cấp **bản cài đặt chính thức** (không công khai mã nguồn).
