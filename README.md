@@ -90,6 +90,7 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 BitPure is **100% free** and **ad-free**. Suggestions, bug reports, and feature ideas are always welcome:
 
 - **GitHub Issues:** [Report a bug or suggest a feature](https://github.com/namxomdoidaugiay/bitpure-releases-window/issues)
+- **Telegram:** [`@nam2904`](https://t.me/nam2904)
 - **Email:** `namxomdoidaugiay@gmail.com`
 - **Zalo (Vietnam):** `0916290490` ([Chat on Zalo](https://zalo.me/0916290490))
 

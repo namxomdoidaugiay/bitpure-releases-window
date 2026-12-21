@@ -75,6 +75,7 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 BitPure hoàn toàn **MIỄN PHÍ** và **không quảng cáo**. Mọi góp ý, báo lỗi hoặc đề xuất tính năng đều rất được hoan nghênh:
 
 - **GitHub Issues:** [Gửi góp ý / báo lỗi công khai](https://github.com/namxomdoidaugiay/bitpure-releases-window/issues)
+- **Telegram:** [`@nam2904`](https://t.me/nam2904)
 - **Email:** `namxomdoidaugiay@gmail.com`
 - **Zalo:** `0916290490` ([Nhắn tin Zalo](https://zalo.me/0916290490))
 
