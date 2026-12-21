@@ -83,12 +83,17 @@ BitPure hoàn toàn **MIỄN PHÍ** và **không quảng cáo**. Mọi góp ý, 
 Nếu bạn yêu thích BitPure và muốn tiếp sức cho tác giả duy trì, cập nhật thêm tính năng mới:
 
 <p align="center">
-  <img src="assets/qr-donate.jpg" alt="Mã QR TPBank ủng hộ" width="220" />
+  <a href="https://paypal.me/TranCongNamNam">
+    <img src="https://img.shields.io/badge/☕_MỜI_TÁC_GIẢ_CÀ_PHÊ-PAYPAL.ME-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Ủng hộ qua PayPal" />
+  </a>
 </p>
 
 <p align="center">
-  <sub><strong>Việt Nam:</strong> Quét mã TPBank (VietQR / Napas 247) bằng app Ngân hàng bất kỳ.<br />
-  <strong>Quốc tế:</strong> Sẽ bổ sung link PayPal / Ko-fi sớm — có thể liên hệ qua <code>namxomdoidaugiay@gmail.com</code>.</sub>
+  <sub><strong>Quốc tế:</strong> <a href="https://paypal.me/TranCongNamNam">paypal.me/TranCongNamNam</a> · <strong>Việt Nam:</strong> Quét mã TPBank bên dưới (VietQR / Napas 247).</sub>
+</p>
+
+<p align="center">
+  <img src="assets/qr-donate.jpg" alt="Mã QR TPBank ủng hộ" width="220" />
 </p>
 
 ---

@@ -98,12 +98,17 @@ BitPure is **100% free** and **ad-free**. Suggestions, bug reports, and feature 
 If BitPure brings you a better listening experience and you'd like to support ongoing development:
 
 <p align="center">
-  <img src="assets/qr-donate.jpg" alt="TPBank VietQR Donate" width="220" />
+  <a href="https://paypal.me/TranCongNamNam">
+    <img src="https://img.shields.io/badge/☕_BUY_ME_A_COFFEE-PAYPAL.ME-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" />
+  </a>
 </p>
 
 <p align="center">
-  <sub><strong>Vietnam:</strong> Scan with any banking app (TPBank · VietQR / Napas 247).<br />
-  <strong>International supporters:</strong> PayPal / Ko-fi link coming soon — feel free to reach out via <code>namxomdoidaugiay@gmail.com</code>.</sub>
+  <sub><strong>International:</strong> <a href="https://paypal.me/TranCongNamNam">paypal.me/TranCongNamNam</a> · <strong>Vietnam:</strong> Scan the TPBank QR below (VietQR / Napas 247).</sub>
+</p>
+
+<p align="center">
+  <img src="assets/qr-donate.jpg" alt="TPBank VietQR Donate" width="220" />
 </p>
 
 ---
