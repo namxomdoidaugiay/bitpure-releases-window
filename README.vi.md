@@ -43,7 +43,7 @@
 | ![Danh sách phát](assets/screenshots/02-playlist.jpg) | ![Thư viện Album](assets/screenshots/03-library-albums.jpg) |
 | **Phát nhạc từ Google Drive** | **Bit Stream Hi-Res (UPnP/DLNA)** |
 | ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
-| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (DSD128 & Spectrogram)** |
+| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Phân tích âm thanh & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
 
 ---

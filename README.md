@@ -43,7 +43,7 @@
 | ![Playlist & Audio Analysis](assets/screenshots/02-playlist.jpg) | ![Library Albums](assets/screenshots/03-library-albums.jpg) |
 | **Google Drive Streaming** | **Bit Stream Hi-Res (UPnP/DLNA)** |
 | ![Google Drive Streaming](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
-| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (DSD128 & Spectrogram)** |
+| **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Audio Analysis & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
 
 ---
