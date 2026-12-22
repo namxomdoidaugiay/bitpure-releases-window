@@ -62,6 +62,16 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 | **`BitPure-Setup-1.2.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
 | **`BitPure-Portable-1.2.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
+> **Lưu ý SmartScreen:** Bộ cài chưa có chữ ký số thương mại nên Windows có thể hiện cảnh báo *"Windows bảo vệ máy tính của bạn"* khi mở lần đầu. Nếu bạn tải trực tiếp từ trang GitHub Releases chính chủ này, hãy nhấn **Thông tin thêm → Chạy dù thế nào đi nữa**. Khi cài đè lên bản cũ, bộ cài sẽ tự động đóng sạch các tiến trình BitPure đang chạy.
+
+<details>
+<summary><strong>Mã kiểm tra SHA-256 (v1.2.0)</strong></summary>
+
+- `BitPure-Setup-1.2.0.exe`: `43B825B8F713130EC9C8CC030E7DDA5F5379AA8B842DB4C5923DCF8F362AF730`
+- `BitPure-Portable-1.2.0.zip`: `6010C74462E26EFBA435E831F86E88DF26F95DC7F207B3E83B003FB72870E19E`
+
+</details>
+
 ---
 
 ## Tính năng nổi bật

@@ -62,6 +62,16 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 | **`BitPure-Setup-1.2.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
 | **`BitPure-Portable-1.2.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
 
+> **SmartScreen Note:** BitPure is not commercially code-signed yet, so Windows Defender SmartScreen may show *"Windows protected your PC"* on first launch. If downloaded from this official GitHub Releases page, click **More info → Run anyway**. Upgrading over an older version automatically closes running BitPure processes before replacing files.
+
+<details>
+<summary><strong>SHA-256 Checksums (v1.2.0)</strong></summary>
+
+- `BitPure-Setup-1.2.0.exe`: `43B825B8F713130EC9C8CC030E7DDA5F5379AA8B842DB4C5923DCF8F362AF730`
+- `BitPure-Portable-1.2.0.zip`: `6010C74462E26EFBA435E831F86E88DF26F95DC7F207B3E83B003FB72870E19E`
+
+</details>
+
 ---
 
 ## Key Features
