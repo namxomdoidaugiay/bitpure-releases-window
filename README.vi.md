@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>Trình nghe nhạc Audiophile dành cho Windows</strong> — xây dựng trên nền tảng <strong>foobar2000 v2 (x64)</strong> và giao diện <strong>Gatefold WebView2</strong>.<br />
-  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong>, <strong>Archive.org</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
+  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Media Server</strong>, <strong>Google Drive</strong>, <strong>Archive.org</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
 </p>
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.1.0-e07a2f?style=flat-square" alt="Release v1.1.0" />
+    <img src="https://img.shields.io/badge/release-v1.2.0-e07a2f?style=flat-square" alt="Release v1.2.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.1.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.2.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -59,8 +59,8 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.1.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
-| **`BitPure-Portable-1.1.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
+| **`BitPure-Setup-1.2.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
+| **`BitPure-Portable-1.2.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
 ---
 
@@ -68,8 +68,9 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 - **Nền tảng phát nhạc foobar2000 (đa định dạng & bit-perfect):** FLAC, WAV, ALAC, AIFF, APE, WavPack, DSD/SACD (DSF, DFF, ISO), CUE sheet, MP3, AAC, OGG, Opus, WMA; hỗ trợ WASAPI Shared/Exclusive & ASIO.
 - **Bit Stream Hi-Res (UPnP/DLNA):** Đẩy nhạc trực tiếp sang Ampli/Streamer DLNA (Onkyo, …), duyệt thư mục đa ổ đĩa siêu nhanh và tự proxy ảnh bìa.
-- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive (hoặc dán thẳng link `archive.org/details/<id>`), chọn định dạng động khi nghe & tải, tải ảnh bìa/booklet scan gốc, tự tạo bộ sưu tập/lọc từ khóa và bấm **Bit Stream** thẳng sang Ampli/DAC.
-- **Google Drive Streaming:** Duyệt thư mục và phát nhạc trực tiếp từ ổ ảo Google Drive.
+- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Cổ điển FLAC), tùy chọn **Jamendo Music** (`client_id`) hoặc dán thẳng link `archive.org/details/<id>`, chọn định dạng động khi nghe & tải, tải ảnh bìa/booklet scan gốc, tự tạo bộ sưu tập/lọc từ khóa và bấm **Bit Stream** thẳng sang Ampli/DAC.
+- **Media Server (Subsonic / Navidrome / Jellyfin):** Kết nối trực tiếp vào máy chủ nhạc tại nhà (**Subsonic, Navidrome, Airsonic, Gonic, Ampache**, **Jellyfin**) qua mạng với đầy đủ ảnh bìa, Thông tin bài hát, phát ngay (Play-First) và giữ nguyên thông tin khi chuyển **Bit Stream**.
+- **Google Drive & Duyệt 2 cột đồng nhất:** Duyệt thư mục và phát nhạc trực tiếp từ ổ ảo Google Drive; giao diện 2 cột có thanh kéo đổi độ rộng (`170–480px`), ảnh bìa inline `32×32` và chiều cao hàng **`48px`** đồng bộ giữa Thư viện, Google Drive và Bit Stream.
 - **Phân tích âm thanh & Thuộc tính bài hát:** True Peak, Clipping, DR, LUFS, Stereo Phase, Spectrogram tối ưu nhẹ GPU.
 - **Internet Radio Hub:** Bộ lọc xếp theo lượt nghe, kiểm tra link sống/chết, ẩn đài lỗi và đồng bộ 2 chiều với Danh sách phát.
 - **Giao diện Fluent Glass nhẹ GPU (`~0% GPU` khi nghe nhạc)** & hỗ trợ đầy đủ **6 ngôn ngữ** (EN / VI / RU / DE / ES / ZH).

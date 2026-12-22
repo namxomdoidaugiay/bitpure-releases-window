@@ -6,12 +6,12 @@
 
 <p align="center">
   <strong>An Audiophile desktop music player for Windows</strong> — built on <strong>foobar2000 v2 (x64)</strong> and the <strong>Gatefold WebView2</strong> interface.<br />
-  Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong> &amp; <strong>Archive.org</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
+  Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Media Server</strong>, <strong>Google Drive</strong> &amp; <strong>Archive.org</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
 </p>
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.1.0-e07a2f?style=flat-square" alt="Release v1.1.0" />
+    <img src="https://img.shields.io/badge/release-v1.2.0-e07a2f?style=flat-square" alt="Release v1.2.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.1.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.2.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -59,8 +59,8 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 
 | File | Type | Description |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.1.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
-| **`BitPure-Portable-1.1.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
+| **`BitPure-Setup-1.2.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
+| **`BitPure-Portable-1.2.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
 
 ---
 
@@ -74,11 +74,14 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
   - Fast multi-drive local folder browsing ($O(1)$ RAM hierarchy index).
   - Built-in artwork proxy to prevent CORS issues.
 - **Archive.org Streaming & Collections:**
-  - Search and stream free Lossless/FLAC/WAV/DSD/MP3 audio directly from Internet Archive, or paste any `archive.org/details/<id>` URL.
+  - Search and stream free Lossless/FLAC/WAV/DSD/MP3 audio directly from Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Classical FLAC), or optional **Jamendo Music** (`client_id`), or paste any `archive.org/details/<id>` URL.
   - Dynamic format selector (updates both streaming and per-track downloads), original **Artwork & Scans** gallery, custom collections/keyword chips, and one-click **Bit Stream** to your Amplifier/DAC.
+- **Media Server Streaming (Subsonic / Navidrome / Jellyfin):**
+  - Connect directly to your home **Subsonic, Navidrome, Airsonic, Gonic, Ampache**, or **Jellyfin** music server over the network.
+  - Full album art, Track Info, Play-First queue loading, and metadata-preserving **Bit Stream** handoff from Playlists.
 - **Google Drive Streaming:**
   - Browse folders and stream music directly from a mounted Google Drive virtual disk.
-  - Unified Format / Duration columns across Library, Google Drive, and Bit Stream.
+  - Redesigned 2-column folder browser with a draggable column resizer (`170–480px`), `32×32` inline cover thumbnails, and unified `48px` row height across Library, Google Drive, and Bit Stream.
 - **Audio Analysis & Track Inspector:**
   - Real-time True Peak, Clipping, Dynamic Range (DR), LUFS, and Stereo Phase inspection.
   - Spectrogram view with a throttled, GPU-friendly playhead loop.
