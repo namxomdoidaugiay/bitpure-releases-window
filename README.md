@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>An Audiophile desktop music player for Windows</strong> — built on <strong>foobar2000 v2 (x64)</strong> and the <strong>Gatefold WebView2</strong> interface.<br />
-  Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
+  Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong> &amp; <strong>Archive.org</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
 </p>
 
 <p align="center">
@@ -48,6 +48,8 @@
 | ![Google Drive Streaming](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
 | **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Audio Analysis & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
+| **Archive.org Lossless Streaming & Collections** | |
+| ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | |
 
 ---
 
@@ -71,6 +73,9 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
   - Stream Hi-Res/Lossless audio directly to DLNA-compatible amplifiers and streamers (e.g., Onkyo).
   - Fast multi-drive local folder browsing ($O(1)$ RAM hierarchy index).
   - Built-in artwork proxy to prevent CORS issues.
+- **Archive.org Streaming & Collections:**
+  - Search and stream free Lossless/FLAC/WAV/DSD/MP3 audio directly from Internet Archive, or paste any `archive.org/details/<id>` URL.
+  - Dynamic format selector (updates both streaming and per-track downloads), original **Artwork & Scans** gallery, custom collections/keyword chips, and one-click **Bit Stream** to your Amplifier/DAC.
 - **Google Drive Streaming:**
   - Browse folders and stream music directly from a mounted Google Drive virtual disk.
   - Unified Format / Duration columns across Library, Google Drive, and Bit Stream.

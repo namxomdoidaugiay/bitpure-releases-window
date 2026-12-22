@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Trình nghe nhạc Audiophile dành cho Windows</strong> — xây dựng trên nền tảng <strong>foobar2000 v2 (x64)</strong> và giao diện <strong>Gatefold WebView2</strong>.<br />
-  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
+  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong>, <strong>Archive.org</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
 </p>
 
 <p align="center">
@@ -48,6 +48,8 @@
 | ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
 | **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Phân tích âm thanh & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
+| **Stream Lossless & Bộ sưu tập Archive.org** | |
+| ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | |
 
 ---
 
@@ -66,6 +68,7 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 - **Nền tảng phát nhạc foobar2000 (đa định dạng & bit-perfect):** FLAC, WAV, ALAC, AIFF, APE, WavPack, DSD/SACD (DSF, DFF, ISO), CUE sheet, MP3, AAC, OGG, Opus, WMA; hỗ trợ WASAPI Shared/Exclusive & ASIO.
 - **Bit Stream Hi-Res (UPnP/DLNA):** Đẩy nhạc trực tiếp sang Ampli/Streamer DLNA (Onkyo, …), duyệt thư mục đa ổ đĩa siêu nhanh và tự proxy ảnh bìa.
+- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive (hoặc dán thẳng link `archive.org/details/<id>`), chọn định dạng động khi nghe & tải, tải ảnh bìa/booklet scan gốc, tự tạo bộ sưu tập/lọc từ khóa và bấm **Bit Stream** thẳng sang Ampli/DAC.
 - **Google Drive Streaming:** Duyệt thư mục và phát nhạc trực tiếp từ ổ ảo Google Drive.
 - **Phân tích âm thanh & Thuộc tính bài hát:** True Peak, Clipping, DR, LUFS, Stereo Phase, Spectrogram tối ưu nhẹ GPU.
 - **Internet Radio Hub:** Bộ lọc xếp theo lượt nghe, kiểm tra link sống/chết, ẩn đài lỗi và đồng bộ 2 chiều với Danh sách phát.
