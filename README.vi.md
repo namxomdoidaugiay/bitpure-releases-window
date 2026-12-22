@@ -48,8 +48,8 @@
 | ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
 | **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Phân tích âm thanh & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
-| **Stream Lossless & Bộ sưu tập Archive.org** | |
-| ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | |
+| **Stream Lossless & Bộ sưu tập Archive.org** | **Media Server (Subsonic / Navidrome / Jellyfin)** |
+| ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | ![Media Server](assets/screenshots/08-media-server.jpg) |
 
 ---
 
