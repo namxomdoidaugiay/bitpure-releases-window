@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.2.1-e07a2f?style=flat-square" alt="Release v1.2.1" />
+    <img src="https://img.shields.io/badge/release-v1.3.0-e07a2f?style=flat-square" alt="Release v1.3.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.2.1-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.3.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -48,7 +48,7 @@
 | ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
 | **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Phân tích âm thanh & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
-| **Stream Lossless & Bộ sưu tập Archive.org** | **Media Server (Subsonic / Navidrome / Jellyfin)** |
+| **Stream Lossless & Bộ sưu tập Archive.org** | **Media Server (Subsonic / Jellyfin / Plex / WebDAV)** |
 | ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | ![Media Server](assets/screenshots/08-media-server.jpg) |
 
 ---
@@ -59,16 +59,16 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.2.1.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
-| **`BitPure-Portable-1.2.1.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
+| **`BitPure-Setup-1.3.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
+| **`BitPure-Portable-1.3.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
 > **Lưu ý SmartScreen:** Bộ cài chưa có chữ ký số thương mại nên Windows có thể hiện cảnh báo *"Windows bảo vệ máy tính của bạn"* khi mở lần đầu. Nếu bạn tải trực tiếp từ trang GitHub Releases chính chủ này, hãy nhấn **Thông tin thêm → Chạy dù thế nào đi nữa**. Khi cài đè lên bản cũ, bộ cài sẽ tự động đóng sạch các tiến trình BitPure đang chạy.
 
 <details>
-<summary><strong>Mã kiểm tra SHA-256 (v1.2.1)</strong></summary>
+<summary><strong>Mã kiểm tra SHA-256 (v1.3.0)</strong></summary>
 
-- `BitPure-Setup-1.2.1.exe`: `7E85F25B423CE323008FEB38B5E9729812C4CC543ABA02FFD525176C78D72CB0`
-- `BitPure-Portable-1.2.1.zip`: `0167926F7D4D5E71E6FB60F9D89C6333CD6044F5ADB12517615313ED0224F8A9`
+- `BitPure-Setup-1.3.0.exe`: `800C03BDE4551A54DE3554A81089AF8B463D02D9F0BE928B48A74B322EDF186C`
+- `BitPure-Portable-1.3.0.zip`: `292F76EF6681927B635A042CD67C56FD1D48B36752AA297DC7F8551EEC160773`
 
 </details>
 
@@ -78,8 +78,8 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 - **Nền tảng phát nhạc foobar2000 (đa định dạng & bit-perfect):** FLAC, WAV, ALAC, AIFF, APE, WavPack, DSD/SACD (DSF, DFF, ISO), CUE sheet, MP3, AAC, OGG, Opus, WMA; hỗ trợ WASAPI Shared/Exclusive & ASIO.
 - **Bit Stream Hi-Res (UPnP/DLNA):** Đẩy nhạc trực tiếp sang Ampli/Streamer DLNA (Onkyo, …), duyệt thư mục đa ổ đĩa siêu nhanh và tự proxy ảnh bìa.
-- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Cổ điển FLAC), tùy chọn **Jamendo Music** (`client_id`) hoặc dán thẳng link `archive.org/details/<id>`, chọn định dạng động khi nghe & tải, tải ảnh bìa/booklet scan gốc, tự tạo bộ sưu tập/lọc từ khóa và bấm **Bit Stream** thẳng sang Ampli/DAC.
-- **Media Server (Subsonic / Navidrome / Jellyfin):** Kết nối trực tiếp vào máy chủ nhạc tại nhà (**Subsonic, Navidrome, Airsonic, Gonic, Ampache**, **Jellyfin**) qua mạng với đầy đủ ảnh bìa, Thông tin bài hát, phát ngay (Play-First) và giữ nguyên thông tin khi chuyển **Bit Stream**.
+- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Cổ điển FLAC), **Netlabels (CC/FLAC)**, **Đĩa than 78rpm**, **Audius**, **ccMixter**, tùy chọn **Jamendo Music** (`client_id`) hoặc dán link `archive.org/details/<id>`; có *Tải thêm*, tự lọc mục khóa `403`, proxy đệm trước chống lag, ảnh bìa/booklet scan gốc và **Bit Stream** thẳng sang Ampli/DAC.
+- **Media Server (Subsonic / Navidrome / Jellyfin / Plex / WebDAV):** Kết nối máy chủ tại nhà (**Subsonic, Navidrome, Airsonic, Gonic, Ampache**, **Jellyfin**, **Plex Music**, **WebDAV** Synology/QNAP/Nextcloud) với lưu & chuyển nhanh nhiều server, nút **Quét lại**, giao diện duyệt WebDAV kiểu Google Drive (Lưới / Danh sách / Cây 2 cột + breadcrumb), **phát tách bài `.cue`**, chọn nhiều bài *Thêm vào Danh sách phát* và proxy đệm trước chống treo.
 - **Google Drive & Duyệt 2 cột đồng nhất:** Duyệt thư mục và phát nhạc trực tiếp từ ổ ảo Google Drive; giao diện 2 cột có thanh kéo đổi độ rộng (`170–480px`), ảnh bìa inline `32×32` và chiều cao hàng **`48px`** đồng bộ giữa Thư viện, Google Drive và Bit Stream.
 - **Phân tích âm thanh & Thuộc tính bài hát:** True Peak, Clipping, DR, LUFS, Stereo Phase, Spectrogram tối ưu nhẹ GPU.
 - **Internet Radio Hub:** Bộ lọc xếp theo lượt nghe, kiểm tra link sống/chết, ẩn đài lỗi và đồng bộ 2 chiều với Danh sách phát.

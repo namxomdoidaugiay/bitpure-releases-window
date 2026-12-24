@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.2.1-e07a2f?style=flat-square" alt="Release v1.2.1" />
+    <img src="https://img.shields.io/badge/release-v1.3.0-e07a2f?style=flat-square" alt="Release v1.3.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.2.1-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.3.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -48,7 +48,7 @@
 | ![Google Drive Streaming](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
 | **Internet Radio Hub (Lossless / FLAC)** | **Now Playing (Audio Analysis & Spectrogram)** |
 | ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
-| **Archive.org Lossless Streaming & Collections** | **Media Server (Subsonic / Navidrome / Jellyfin)** |
+| **Archive.org Lossless Streaming & Collections** | **Media Server (Subsonic / Jellyfin / Plex / WebDAV)** |
 | ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) | ![Media Server](assets/screenshots/08-media-server.jpg) |
 
 ---
@@ -59,16 +59,16 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 
 | File | Type | Description |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.2.1.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
-| **`BitPure-Portable-1.2.1.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
+| **`BitPure-Setup-1.3.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
+| **`BitPure-Portable-1.3.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
 
 > **SmartScreen Note:** BitPure is not commercially code-signed yet, so Windows Defender SmartScreen may show *"Windows protected your PC"* on first launch. If downloaded from this official GitHub Releases page, click **More info → Run anyway**. Upgrading over an older version automatically closes running BitPure processes before replacing files.
 
 <details>
-<summary><strong>SHA-256 Checksums (v1.2.1)</strong></summary>
+<summary><strong>SHA-256 Checksums (v1.3.0)</strong></summary>
 
-- `BitPure-Setup-1.2.1.exe`: `7E85F25B423CE323008FEB38B5E9729812C4CC543ABA02FFD525176C78D72CB0`
-- `BitPure-Portable-1.2.1.zip`: `0167926F7D4D5E71E6FB60F9D89C6333CD6044F5ADB12517615313ED0224F8A9`
+- `BitPure-Setup-1.3.0.exe`: `800C03BDE4551A54DE3554A81089AF8B463D02D9F0BE928B48A74B322EDF186C`
+- `BitPure-Portable-1.3.0.zip`: `292F76EF6681927B635A042CD67C56FD1D48B36752AA297DC7F8551EEC160773`
 
 </details>
 
@@ -84,11 +84,11 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
   - Fast multi-drive local folder browsing ($O(1)$ RAM hierarchy index).
   - Built-in artwork proxy to prevent CORS issues.
 - **Archive.org Streaming & Collections:**
-  - Search and stream free Lossless/FLAC/WAV/DSD/MP3 audio directly from Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Classical FLAC), or optional **Jamendo Music** (`client_id`), or paste any `archive.org/details/<id>` URL.
-  - Dynamic format selector (updates both streaming and per-track downloads), original **Artwork & Scans** gallery, custom collections/keyword chips, and one-click **Bit Stream** to your Amplifier/DAC.
-- **Media Server Streaming (Subsonic / Navidrome / Jellyfin):**
-  - Connect directly to your home **Subsonic, Navidrome, Airsonic, Gonic, Ampache**, or **Jellyfin** music server over the network.
-  - Full album art, Track Info, Play-First queue loading, and metadata-preserving **Bit Stream** handoff from Playlists.
+  - Search and stream free Lossless/FLAC/WAV/DSD/MP3 audio directly from Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Classical FLAC), **Netlabels (CC/FLAC)**, **78rpm Vinyl**, **Audius**, **ccMixter**, or optional **Jamendo Music** (`client_id`), or paste any `archive.org/details/<id>` URL.
+  - Dynamic format selector, pagination (*Load more*), automatic `403` restriction filtering, local pre-buffering proxy to eliminate UI freezes, original **Artwork & Scans** gallery, and one-click **Bit Stream**.
+- **Media Server Streaming (Subsonic / Navidrome / Jellyfin / Plex / WebDAV):**
+  - Connect to home **Subsonic, Navidrome, Airsonic, Gonic, Ampache**, **Jellyfin**, **Plex Music**, or **WebDAV** (Synology / QNAP / Nextcloud) servers with saved multi-server quick switching and a **Rescan** button.
+  - Google Drive-style **WebDAV** folder browser (Grid / List / 2-column Tree + breadcrumb), **`.cue` sheet splitting**, Basic Auth + Range/seek, multi-select *Add to Playlist*, and anti-lag pre-buffering proxy.
 - **Google Drive Streaming:**
   - Browse folders and stream music directly from a mounted Google Drive virtual disk.
   - Redesigned 2-column folder browser with a draggable column resizer (`170–480px`), `32×32` inline cover thumbnails, and unified `48px` row height across Library, Google Drive, and Bit Stream.
