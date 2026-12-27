@@ -1,22 +1,25 @@
 <p align="center">
-  <img src="gatefold-1.4-community-portable/branding/app-icon-1x1.png" alt="BitPure Logo" width="96" />
+  <img src="assets/app-icon-1x1.png" alt="BitPure Logo" width="96" />
 </p>
 
 <h1 align="center">BitPure Audiophile Player</h1>
 
 <p align="center">
   <strong>Trình nghe nhạc Audiophile dành cho Windows</strong> — xây dựng trên nền tảng <strong>foobar2000 v2 (x64)</strong> và giao diện <strong>Gatefold WebView2</strong>.<br />
-  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Google Drive</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
+  Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Media Server</strong>, <strong>Google Drive</strong>, <strong>Archive.org</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
 </p>
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v1.4.0-e07a2f?style=flat-square" alt="Release v1.4.0" />
   </a>
+  <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
+    <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
+  </a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=flat-square" alt="Windows 10 | 11" />
   <img src="https://img.shields.io/badge/languages-EN%20%7C%20VI%20%7C%20RU%20%7C%20DE%20%7C%20ES%20%7C%20ZH-4c8bf5?style=flat-square" alt="6 Languages" />
   <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-MIT-555555?style=flat-square" alt="MIT License" />
+    <img src="https://img.shields.io/badge/license-Proprietary_%2B_MIT-555555?style=flat-square" alt="License" />
   </a>
 </p>
 
@@ -30,81 +33,99 @@
   <a href="README.md">Read in English</a> · <strong>Tiếng Việt</strong>
 </p>
 
-> **Lưu ý bản quyền:** BitPure là bản phát triển tùy biến dựa trên mã nguồn mở **Gatefold** (giấy phép **MIT** — xem tệp [`LICENSE`](LICENSE) và [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
+<p align="center">
+  <img src="assets/screenshots/09-turntable-studio.jpg" alt="BitPure Đĩa than vật lý & VU đôi" width="100%" />
+</p>
 
 ---
 
-## Tải về (Download)
+## Hình ảnh giao diện
 
-Tải bản phát hành mới nhất tại trang [**Releases**](https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest):
+| Đĩa than vật lý & VU đôi | Băng cối Studer & Sóng nhạc |
+| :---: | :---: |
+| ![Đĩa than vật lý](assets/screenshots/09-turntable-studio.jpg) | ![Băng cối Studer](assets/screenshots/10-reel-studer.jpg) |
+| **Danh sách phát & Băng cối Revox** | **Now Playing (Phân tích âm thanh & Spectrogram)** |
+| ![Băng cối Revox](assets/screenshots/11-playlist-reel-revox.jpg) | ![Now Playing](assets/screenshots/01-now-playing.jpg) |
+| **Danh sách phát & Phân tích âm thanh** | **Thư viện Album** |
+| ![Danh sách phát](assets/screenshots/02-playlist.jpg) | ![Thư viện Album](assets/screenshots/03-library-albums.jpg) |
+| **Phát nhạc từ Google Drive** | **Bit Stream Hi-Res (UPnP/DLNA)** |
+| ![Google Drive](assets/screenshots/04-google-drive.jpg) | ![Bit Stream Hi-Res](assets/screenshots/05-bitstream-hires.jpg) |
+| **Internet Radio Hub (Lossless / FLAC)** | **Stream Lossless & Bộ sưu tập Archive.org** |
+| ![Internet Radio Hub](assets/screenshots/06-radio-lossless.jpg) | ![Archive.org Streaming](assets/screenshots/07-archive-org.jpg) |
+| **Media Server (Subsonic / Jellyfin / Plex / WebDAV)** | |
+| ![Media Server](assets/screenshots/08-media-server.jpg) | |
+
+---
+
+## Tải về
+
+Tải bản phát hành chính thức mới nhất tại trang [**Releases**](https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest):
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |
 | **`BitPure-Setup-1.4.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
 | **`BitPure-Portable-1.4.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
+> **Lưu ý SmartScreen:** Bộ cài chưa có chữ ký số thương mại nên Windows có thể hiện cảnh báo *"Windows bảo vệ máy tính của bạn"* khi mở lần đầu. Nếu bạn tải trực tiếp từ trang GitHub Releases chính chủ này, hãy nhấn **Thông tin thêm → Chạy dù thế nào đi nữa**. Khi cài đè lên bản cũ, bộ cài sẽ tự động đóng sạch các tiến trình BitPure đang chạy.
+
+<details>
+<summary><strong>Mã kiểm tra SHA-256 (v1.4.0)</strong></summary>
+
+- `BitPure-Setup-1.4.0.exe`: `FD6E74CB1221FF95037A36ED24E7F172AE250713038F3F186C2EECBCA641B23E`
+- `BitPure-Portable-1.4.0.zip`: `AADBE3F472C77434978297A8B2CC1585F01619D560197839D25A7C7F4E3751CB`
+
+</details>
+
 ---
 
 ## Tính năng nổi bật
 
-- **Nền tảng phát nhạc foobar2000 (đa định dạng & bit-perfect):**
-  - Chơi mượt hầu hết mọi định dạng âm thanh: Hi-Res & Lossless (**FLAC, WAV, ALAC, AIFF, APE, WavPack**), **DSD / SACD** (**DSF, DFF, ISO**), **CUE sheet**, cùng các định dạng nén (**MP3, AAC, OGG, Opus, WMA**).
-  - Hỗ trợ xuất âm thanh chất lượng cao (WASAPI Shared/Exclusive, ASIO) và quản lý thư viện/playlist tốc độ cao.
-- **Bit Stream Hi-Res (UPnP/DLNA):**
-  - Đẩy luồng âm thanh Hi-Res/Lossless trực tiếp sang Ampli/Streamer hỗ trợ DLNA (Onkyo, …).
-  - Duyệt cây thư mục cục bộ đa ổ đĩa tốc độ cao ($O(1)$ RAM index).
-  - Tự động proxy ảnh bìa qua `127.0.0.1:3060/api/media/art-proxy` để tránh lỗi CORS.
-- **Google Drive Streaming:**
-  - Duyệt cây thư mục và phát nhạc trực tiếp từ ổ ảo `H:\`.
-  - Đồng bộ cột Định dạng / Thời lượng, ảnh bìa inline `32×32` và chiều cao hàng `48px` giữa Thư viện, Google Drive và Bit Stream.
-- **Archive.org & Media Server Streaming:**
-  - Nghe trực tiếp FLAC/WAV/DSF/MP3 từ **Archive.org**, **Live Music Archive (`etree`)**, **Musopen**, **Netlabels (CC/FLAC)**, **Đĩa than 78rpm**, **Audius**, **ccMixter**, và **Jamendo Music** (tùy chọn `client_id`), tự lọc mục khóa `403` và đệm trước qua proxy cục bộ chống lag.
-  - Kết nối tới **Subsonic / Navidrome / Airsonic / Gonic / Ampache**, **Jellyfin**, **Plex Music**, hoặc **WebDAV** (Synology / QNAP / Nextcloud) với lưu & chuyển nhanh nhiều server, giao diện duyệt kiểu Google Drive, **phát tách bài `.cue`**, chọn nhiều bài *Thêm vào Danh sách phát* và nút *Quét lại*.
-- **Phân tích âm thanh & Thuộc tính bài hát:**
-  - Kiểm định True Peak, Clipping, Dynamic Range (DR), LUFS, cân bằng pha Stereo.
-  - Biểu đồ phổ tần số (Spectrogram) với vòng lặp playhead tối ưu nhẹ GPU.
-- **Internet Radio Hub:**
-  - Bộ lọc đa dạng (*Việt Nam*, *Nhạc Việt*, *Lossless*, *Quốc tế*, *Thể loại*, tự lưu từ khóa) xếp theo lượt nghe nhiều nhất và đồng bộ 2 chiều với Danh sách phát.
-  - Hỗ trợ **Kiểm tra link sống/chết** & **Ẩn đài lỗi** dùng chung giữa tab Radio và Danh sách phát.
-- **Giao diện Fluent Glass tối ưu nhẹ GPU:**
-  - Màu nền tự động trích xuất từ ảnh bìa (kèm fallback CORS proxy).
-  - Lớp nền kính mờ thu nhỏ `25% × 25%` + biểu tượng sóng nhạc 3 cột tĩnh (`~0% GPU` khi nghe nhạc).
+- **Máy Đĩa than vật lý & 3 mẫu Băng cối Studio:**
+  - Chế độ **Đĩa than vật lý** với mâm đĩa xoay, nhãn theo ảnh bìa album và **cần kim chuyển động mượt (`750ms`)**, cùng **3 mẫu Băng cối Studio** (**Revox**, **Pioneer**, **Studer**) tích hợp đồng hồ VU kim thật vẩy theo nhạc.
+  - Nút chọn nhanh **FPS (`30 FPS / 60 FPS / Màn hình`)** đồng bộ Đang phát, Thông tin và Cài đặt để tối ưu GPU.
+- **Nền tảng phát nhạc foobar2000 (đa định dạng & bit-perfect):** FLAC, WAV, ALAC, AIFF, APE, WavPack, DSD/SACD (DSF, DFF, ISO), CUE sheet, MP3, AAC, OGG, Opus, WMA; hỗ trợ WASAPI Shared/Exclusive & ASIO.
+- **Bit Stream Hi-Res (UPnP/DLNA):** Đẩy nhạc trực tiếp sang Ampli/Streamer DLNA (Onkyo, …), duyệt thư mục đa ổ đĩa siêu nhanh và tự proxy ảnh bìa.
+- **Archive.org Streaming & Bộ sưu tập cá nhân:** Tìm kiếm và nghe trực tiếp Lossless/FLAC/WAV/DSD/MP3 miễn phí từ Internet Archive, **Live Music Archive (`etree`)**, **Musopen** (Cổ điển FLAC), **Netlabels (CC/FLAC)**, **Đĩa than 78rpm**, **Audius**, **ccMixter**, tùy chọn **Jamendo Music** (`client_id`) hoặc dán link `archive.org/details/<id>`; có *Tải thêm*, tự lọc mục khóa `403`, proxy đệm trước chống lag, ảnh bìa/booklet scan gốc và **Bit Stream** thẳng sang Ampli/DAC.
+- **Media Server (Subsonic / Navidrome / Jellyfin / Plex / WebDAV):** Kết nối máy chủ tại nhà (**Subsonic, Navidrome, Airsonic, Gonic, Ampache**, **Jellyfin**, **Plex Music**, **WebDAV** Synology/QNAP/Nextcloud) với lưu & chuyển nhanh nhiều server, nút **Quét lại**, giao diện duyệt WebDAV kiểu Google Drive (Lưới / Danh sách / Cây 2 cột + breadcrumb), **phát tách bài `.cue`**, chọn nhiều bài *Thêm vào Danh sách phát* và proxy đệm trước chống treo.
+- **Google Drive & Duyệt 2 cột đồng nhất:** Duyệt thư mục và phát nhạc trực tiếp từ ổ ảo Google Drive; giao diện 2 cột có thanh kéo đổi độ rộng (`170–480px`), ảnh bìa inline `32×32` và chiều cao hàng **`48px`** đồng bộ giữa Thư viện, Google Drive và Bit Stream.
+- **Phân tích âm thanh & Thuộc tính bài hát:** True Peak, Clipping, DR, LUFS, Stereo Phase, Spectrogram tối ưu nhẹ GPU.
+- **Internet Radio Hub:** Bộ lọc xếp theo lượt nghe, kiểm tra link sống/chết, ẩn đài lỗi và đồng bộ 2 chiều với Danh sách phát.
+- **Giao diện Fluent Glass nhẹ GPU (`~0% GPU` khi nghe nhạc)** & hỗ trợ đầy đủ **6 ngôn ngữ** (EN / VI / RU / DE / ES / ZH).
 
 ---
 
-## Cấu trúc thư mục chính
+## Góp ý & Mời cà phê
 
-```text
-├── gatefold-1.4-community-portable/
-│   ├── BitPure.exe                           # Launcher chính (quản lý foobar2000 & bridges)
-│   ├── foobar2000/profile/webview-ui/default/# Mã nguồn giao diện WebView2 (nguồn duy nhất)
-│   ├── hires-streamer-bridge/server.js       # Backend Node.js cổng 3060 (DLNA, Media Hub, Radio)
-│   └── gdrive-bridge/                        # Cầu nối Google Drive (cổng 18765)
-├── tools/
-│   ├── verify-and-sync.ps1                   # Kiểm tra cú pháp JS & đồ thị ES Module
-│   └── build-portable-dist.ps1               # Đóng gói bản sạch vào dist/BitPure-Portable-Clean
-├── docs/
-│   └── NHAT-KY-PHIEN.md                      # Nhật ký chi tiết từng phiên phát triển
-└── AGENTS.md                                 # Cẩm nang kỹ thuật, quy ước & bẫy hệ thống
-```
+BitPure hoàn toàn **MIỄN PHÍ** và **không quảng cáo**. Mọi góp ý, báo lỗi hoặc đề xuất tính năng đều rất được hoan nghênh:
 
----
+- **GitHub Issues:** [Gửi góp ý / báo lỗi công khai](https://github.com/namxomdoidaugiay/bitpure-releases-window/issues)
+- **Telegram:** [`@nam2904`](https://t.me/nam2904)
+- **Email:** `namxomdoidaugiay@gmail.com`
+- **Zalo:** `0916290490` ([Nhắn tin Zalo](https://zalo.me/0916290490))
 
-## Khởi chạy & Kiểm chứng
+### Mời tác giả ly cà phê (tùy tâm)
 
-1. Mở ứng dụng bằng **`gatefold-1.4-community-portable/BitPure.exe`** (tự khởi chạy `foobar2000.exe` và các bridge nền cổng `3060` / `18765`).
-2. Kiểm tra cú pháp và đồ thị import sau khi chỉnh sửa:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File "tools\verify-and-sync.ps1" -NoSync
-   ```
-3. Đóng gói bản portable sạch:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File "tools\build-portable-dist.ps1"
-   ```
+Nếu bạn yêu thích BitPure và muốn tiếp sức cho tác giả duy trì, cập nhật thêm tính năng mới:
+
+<p align="center">
+  <a href="https://paypal.me/TranCongNamNam">
+    <img src="https://img.shields.io/badge/☕_MỜI_TÁC_GIẢ_CÀ_PHÊ-PAYPAL.ME-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Ủng hộ qua PayPal" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><strong>Quốc tế:</strong> <a href="https://paypal.me/TranCongNamNam">paypal.me/TranCongNamNam</a> · <strong>Việt Nam:</strong> Quét mã TPBank bên dưới (VietQR / Napas 247).</sub>
+</p>
+
+<p align="center">
+  <img src="assets/qr-donate.jpg" alt="Mã QR TPBank ủng hộ" width="220" />
+</p>
 
 ---
 
-## Ghi nhận & Giấy phép
+## Bản quyền & Lưu ý
 
-- Dự án gốc: **Gatefold** (phát hành theo giấy phép **MIT** — giữ nguyên tại [`LICENSE`](LICENSE)).
-- Phát triển & tùy biến **BitPure**: [@namxomdoidaugiay](https://github.com/namxomdoidaugiay).
+Kho lưu trữ này chỉ cung cấp **bản cài đặt chính thức** (không công khai mã nguồn).
+
+- Phần giao diện nền gốc **Gatefold** tuân theo giấy phép **MIT** (xem [`LICENSE`](LICENSE) và [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
+- Toàn bộ tính năng mở rộng do **BitPure** phát triển (Bit Stream DLNA, cầu nối Google Drive, Radio Hub, tối ưu giao diện, bộ 6 ngôn ngữ, Launcher và trình cài đặt Windows) thuộc bản quyền **© 2026 @namxomdoidaugiay — All Rights Reserved**. Không được sao chép, chỉnh sửa hoặc phân phối lại khi chưa có sự cho phép bằng văn bản.
