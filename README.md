@@ -5,7 +5,7 @@
 <h1 align="center">BitPure Audiophile Player</h1>
 
 <p align="center">
-  <strong>An Audiophile desktop music player for Windows</strong> — built on <strong>foobar2000 v2 (x64)</strong> and the <strong>Gatefold WebView2</strong> interface.<br />
+  <strong>An Audiophile desktop music player for Windows</strong> — powered by a <strong>100% Native Rust Core</strong> (<code>BitPure.exe</code> &amp; <code>hires-bridge.exe</code>), <strong>foobar2000 v2 (x64)</strong>, and the <strong>Gatefold WebView2</strong> interface.<br />
   Featuring <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Media Server</strong>, <strong>Google Drive</strong> &amp; <strong>Archive.org</strong> streaming, <strong>real-time Audio Analysis</strong>, and <strong>Internet Radio</strong>.
 </p>
 
@@ -13,6 +13,7 @@
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v2.0.0-e07a2f?style=flat-square" alt="Release v2.0.0" />
   </a>
+  <img src="https://img.shields.io/badge/Core-Rust_Native-dea584?style=flat-square&logo=rust&logoColor=white" alt="Rust Native Core" />
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
   </a>
@@ -75,6 +76,14 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 - `BitPure-Portable-2.0.0.zip`: `2FF5990C003AFB0EE354498ED5AADCE34B27F44CEB15FE4288DB839CE09DFF2B`
 
 </details>
+
+---
+
+## 🦀 What's New in v2.0.0 — Rust Native Core
+
+- **100% Native Rust Bridge & Launcher:** Migrated from Node.js + Python (`~96.3 MB`) to two compact native Rust binaries: `BitPure.exe` (**1.94 MB**) and `hires-bridge.exe` (**7.18 MB**).
+- **Instant Startup, Lower RAM, Zero-Orphan Shutdown:** Powered by Tokio/Axum async I/O with automatic cleanup when exiting `foobar2000`.
+- **30 FPS Locked Analog Decks:** Turntable, Cassette, Walkman, and Studio Reel-to-Reel decks run smoothly at **30 FPS** for minimal GPU usage.
 
 ---
 

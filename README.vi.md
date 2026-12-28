@@ -5,7 +5,7 @@
 <h1 align="center">BitPure Audiophile Player</h1>
 
 <p align="center">
-  <strong>Trình nghe nhạc Audiophile dành cho Windows</strong> — xây dựng trên nền tảng <strong>foobar2000 v2 (x64)</strong> và giao diện <strong>Gatefold WebView2</strong>.<br />
+  <strong>Trình nghe nhạc Audiophile dành cho Windows</strong> — vận hành trên <strong>lõi Rust nguyên bản 100%</strong> (<code>BitPure.exe</code> &amp; <code>hires-bridge.exe</code>), <strong>foobar2000 v2 (x64)</strong> và giao diện <strong>Gatefold WebView2</strong>.<br />
   Tích hợp <strong>Bit Stream Hi-Res (UPnP/DLNA)</strong>, <strong>Media Server</strong>, <strong>Google Drive</strong>, <strong>Archive.org</strong>, <strong>Phân tích âm thanh chuyên sâu</strong> và <strong>Internet Radio</strong>.
 </p>
 
@@ -13,6 +13,7 @@
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
     <img src="https://img.shields.io/badge/release-v2.0.0-e07a2f?style=flat-square" alt="Release v2.0.0" />
   </a>
+  <img src="https://img.shields.io/badge/Core-Rust_Native-dea584?style=flat-square&logo=rust&logoColor=white" alt="Rust Native Core" />
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
   </a>
@@ -75,6 +76,14 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 - `BitPure-Portable-2.0.0.zip`: `2FF5990C003AFB0EE354498ED5AADCE34B27F44CEB15FE4288DB839CE09DFF2B`
 
 </details>
+
+---
+
+## 🦀 Điểm mới nổi bật ở v2.0.0 — Kiến trúc lõi Rust
+
+- **Chuyển đổi 100% Cầu nối & Launcher sang Rust nguyên bản:** Loại bỏ hoàn toàn runtime Node.js & Python (`~96.3 MB`), thay bằng `BitPure.exe` (**1.94 MB**) và `hires-bridge.exe` (**7.18 MB**).
+- **Khởi động tức thì, nhẹ RAM, tự tắt sạch tiến trình nền:** Vận hành trên Tokio/Axum đa luồng bất đồng bộ và tự động tắt khi đóng `foobar2000`.
+- **Khóa cứng 30 FPS cho đầu phát Analog:** Đĩa than, Băng cối, Cassette, Walkman chạy mượt ở **30 FPS** giúp tối ưu GPU.
 
 ---
 
