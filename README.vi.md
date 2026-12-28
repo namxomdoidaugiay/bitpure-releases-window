@@ -109,7 +109,7 @@ Nếu bạn yêu thích BitPure và muốn tiếp sức cho tác giả duy trì,
 
 <p align="center">
   <a href="https://paypal.me/TranCongNamNam">
-    <img src="https://img.shields.io/badge/☕_MỜI_TÁC_GIẢ_CÀ_PHÊ-PAYPAL.ME-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Ủng hộ qua PayPal" />
+    <img src="https://img.shields.io/badge/M%E1%BB%9Di_C%C3%A0_Ph%C3%AA-PayPal.me-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Ủng hộ qua PayPal" />
   </a>
 </p>
 

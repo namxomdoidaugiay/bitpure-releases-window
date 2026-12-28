@@ -125,7 +125,7 @@ If BitPure brings you a better listening experience and you'd like to support on
 
 <p align="center">
   <a href="https://paypal.me/TranCongNamNam">
-    <img src="https://img.shields.io/badge/☕_BUY_ME_A_COFFEE-PAYPAL.ME-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" />
+    <img src="https://img.shields.io/badge/Buy_Me_a_Coffee-PayPal.me-0070ba?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" />
   </a>
 </p>
 
