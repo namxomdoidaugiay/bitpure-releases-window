@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.4.0-e07a2f?style=flat-square" alt="Release v1.4.0" />
+    <img src="https://img.shields.io/badge/release-v2.0.0-e07a2f?style=flat-square" alt="Release v2.0.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v1.4.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_DOWNLOAD_FOR_WINDOWS-BITPURE_SETUP_v2.0.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -63,16 +63,16 @@ Get the latest official release from the [**Releases**](https://github.com/namxo
 
 | File | Type | Description |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.4.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
-| **`BitPure-Portable-1.4.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
+| **`BitPure-Setup-2.0.0.exe`** | Windows Installer *(Recommended)* | Installs to `%LocalAppData%\Programs\BitPure` (no admin required). Registers **Default Apps** (21 audio formats) and **Explorer context menus** (*Play with BitPure* / *Enqueue in BitPure*), with clean removal on uninstall. |
+| **`BitPure-Portable-2.0.0.zip`** | Portable Archive | Extract to a local drive (avoid OneDrive folders) and run `BitPure.exe`. |
 
 > **SmartScreen Note:** BitPure is not commercially code-signed yet, so Windows Defender SmartScreen may show *"Windows protected your PC"* on first launch. If downloaded from this official GitHub Releases page, click **More info → Run anyway**. Upgrading over an older version automatically closes running BitPure processes before replacing files.
 
 <details>
-<summary><strong>SHA-256 Checksums (v1.4.0)</strong></summary>
+<summary><strong>SHA-256 Checksums (v2.0.0)</strong></summary>
 
-- `BitPure-Setup-1.4.0.exe`: `FD6E74CB1221FF95037A36ED24E7F172AE250713038F3F186C2EECBCA641B23E`
-- `BitPure-Portable-1.4.0.zip`: `AADBE3F472C77434978297A8B2CC1585F01619D560197839D25A7C7F4E3751CB`
+- `BitPure-Setup-2.0.0.exe`: `ABEFB9B35B86E7C797217EFF85644225EEEE52CBB92BE85EFE9ADF752AC31737`
+- `BitPure-Portable-2.0.0.zip`: `2FF5990C003AFB0EE354498ED5AADCE34B27F44CEB15FE4288DB839CE09DFF2B`
 
 </details>
 

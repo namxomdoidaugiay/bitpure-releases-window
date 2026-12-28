@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/release-v1.4.0-e07a2f?style=flat-square" alt="Release v1.4.0" />
+    <img src="https://img.shields.io/badge/release-v2.0.0-e07a2f?style=flat-square" alt="Release v2.0.0" />
   </a>
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases">
     <img src="https://img.shields.io/github/downloads/namxomdoidaugiay/bitpure-releases-window/total?style=flat-square&color=7c3aed" alt="Total Downloads" />
@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/namxomdoidaugiay/bitpure-releases-window/releases/latest">
-    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v1.4.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
+    <img src="https://img.shields.io/badge/⬇_TẢI_VỀ_CHO_WINDOWS-BITPURE_SETUP_v2.0.0-e07a2f?style=for-the-badge" alt="Download BitPure Setup" />
   </a>
 </p>
 
@@ -63,16 +63,16 @@ Tải bản phát hành chính thức mới nhất tại trang [**Releases**](ht
 
 | Tệp tải về | Loại | Mô tả |
 | :--- | :--- | :--- |
-| **`BitPure-Setup-1.4.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
-| **`BitPure-Portable-1.4.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
+| **`BitPure-Setup-2.0.0.exe`** | Bộ cài Windows *(Khuyên dùng)* | Cài vào `%LocalAppData%\Programs\BitPure` (không cần quyền Admin). Tự tích hợp **Default Apps** (21 định dạng nhạc) và **menu chuột phải Explorer** (*Phát bằng BitPure* / *Thêm vào danh sách phát BitPure*). |
+| **`BitPure-Portable-2.0.0.zip`** | Bản Portable | Giải nén vào ổ cục bộ (tránh thư mục OneDrive) rồi mở `BitPure.exe`. |
 
 > **Lưu ý SmartScreen:** Bộ cài chưa có chữ ký số thương mại nên Windows có thể hiện cảnh báo *"Windows bảo vệ máy tính của bạn"* khi mở lần đầu. Nếu bạn tải trực tiếp từ trang GitHub Releases chính chủ này, hãy nhấn **Thông tin thêm → Chạy dù thế nào đi nữa**. Khi cài đè lên bản cũ, bộ cài sẽ tự động đóng sạch các tiến trình BitPure đang chạy.
 
 <details>
-<summary><strong>Mã kiểm tra SHA-256 (v1.4.0)</strong></summary>
+<summary><strong>Mã kiểm tra SHA-256 (v2.0.0)</strong></summary>
 
-- `BitPure-Setup-1.4.0.exe`: `FD6E74CB1221FF95037A36ED24E7F172AE250713038F3F186C2EECBCA641B23E`
-- `BitPure-Portable-1.4.0.zip`: `AADBE3F472C77434978297A8B2CC1585F01619D560197839D25A7C7F4E3751CB`
+- `BitPure-Setup-2.0.0.exe`: `ABEFB9B35B86E7C797217EFF85644225EEEE52CBB92BE85EFE9ADF752AC31737`
+- `BitPure-Portable-2.0.0.zip`: `2FF5990C003AFB0EE354498ED5AADCE34B27F44CEB15FE4288DB839CE09DFF2B`
 
 </details>
 
